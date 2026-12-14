@@ -53,7 +53,7 @@ Embeddings run **locally** via `sentence-transformers` — no additional key nee
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/waseemkhan606/AgenticAI_SSR_Project1.git
+git clone https://github.com/SushmithaMuruga96/AgenticAI_SSR_Project1.git
 cd AgenticAI_SSR_Project1
 ```
 
